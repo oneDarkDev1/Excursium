@@ -50,5 +50,5 @@ def test_auth(selenium):
     auth_page.password_field.send_keys("123")
 
 
-    time.sleep(10)
+
 

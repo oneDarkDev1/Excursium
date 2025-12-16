@@ -15,3 +15,6 @@ class AuthPage(BasePage):
     @property
     def password_field(self):
         return self.driver.find_element(*AuthPageLocators.password_field)
+    @property
+    def login_bttn(self):
+        return self.driver.find_element(*AuthPageLocators.login_bttn)
